@@ -4032,7 +4032,7 @@ It's allright
 
 ## Hey Jude ##
 && The Beatles &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 ++
 
 [1-2: F C(7) F A#]
 Hey Jude, don't make it bad
