@@ -1519,49 +1519,6 @@ nic stejné nebude dál, svět promění se pak
 
 
 
-## A Sky Full Of Stars ##
-&& Coldplay &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[0-1+R+I+2: D#m H F# A#m]
-x2
-
-'Cause you're a sky, 'cause you're a sky full of stars
-I'm gonna give you my heart
-'Cause you're a sky, 'cause you're a sky full of stars
-'Cause you light up the path
-
-I don't care, go on and tear me apart
-I don't care if you do, ooh-ooh, ooh
-'Cause in a sky, 'cause in a sky full of stars
-I think I saw you
-
-x3
-
-'Cause you're a sky, 'cause you're a sky full of stars
-I wanna die in your arms, oh, oh-oh
-'Cause you get lighter the more it gets dark
-I'm gonna give you my heart, oh
-
-[R: D#m H F# A#m, A#m]
-I don't care, go on and tear me apart
-I don't care if you do, ooh-ooh, ooh
-'Cause in a sky, 'cause in a sky full of stars
-I think I see you
-I think I see you
-
-[3: D#m H F# A#m H C# D#m F#]
-x4
-x2
-
-[Z: H C# D#m F#]
-'Cause you're a sky, you're a sky full of stars
-Such a heavenly view
-You're such a heavenly view
-x3
-
-
-
 ## Across The Universe ##
 && The Beatles &&
 ++ z akordy.kytary.cz, zatím bez kontroly ++
@@ -2052,7 +2009,7 @@ Bad guy, bad guy, I'm a bad
 
 ## Bad Moon Rising ##
 && Creedence Clearwater Revival &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 ++
 
 [1: D A G]
 I see the bad moon a-rising
@@ -2060,7 +2017,7 @@ I see trouble on the way
 I see earthquakes and lightning
 I see bad times today
 
-[R: G D A]
+[R: G D A G D]
 Don't go around tonight
 Well, it's bound to take your life
 There's a bad moon on the rise
@@ -2071,7 +2028,7 @@ I know the end is coming soon
 I fear rivers overflowing
 I hear the voice of rage and ruin
 
-[R: G D A]
+[R: G D A G D]
 Don't go around tonight
 Well, it's bound to take your life
 There's a bad moon on the rise
@@ -2991,47 +2948,6 @@ I won't be late for this, late for that, late for the love of my life
 And when I die alone, when I die alone, when I die I'll be on time
 
 [Z: D# G#]
-
-
-
-## Clocks ##
-&& Coldplay &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[0: Fm]
-
-[1+R+2: D# A#m Fm(/G#)]
-Lights go out and I can't be saved, tides that I tried to swim against
-Brought me down upon my knees, oh I beg, I beg and plead singing
-Come out of the things unsaid, shoot an apple off my head and a
-Trouble that can't be named, tigers waiting to be tamed singing
-
-You are You are
-
-Confusion never stops, closing walls and ticking clocks gonna
-come back and take you home, I could not stop that you now know singing
-Come out upon my seas, curse missed opportunities am I
-A part of the cure, or am I a part of the disease? singing
-
-You are You are
-You are You are
-You are You are
-
-[B: F#(maj7) C# G#]
-And nothing else compares
-Oh, nothing else compares
-And nothing else compares
-
-[R: Fm D# A#m]
-You are You are
-
-[Z: D# A#m Fm(/G#), D# A#m Fm(/G#) D# A#m Fm]
-Home, home, where I wanted to go
-Home, home, where I wanted to go
-Home, home, where I wanted to go
-You are
-Home, home, where I wanted to go
-You are
 
 
 
@@ -3982,7 +3898,7 @@ Everybody look what's goin'
 
 ## Fortunate Son ##
 && Creedence Clearwater Revival &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 ++
 
 [1: G F C]
 Some folks are born, made to wave the flag
@@ -4141,72 +4057,9 @@ Soon, you'll need a man
 
 
 
-## Gorale ##
-&& Čechomor &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[D G A]
-Za lasami, za gorami, za dolinami
-pobili się dwaj gorale ciupagami
-
-Hej gorale, nie bijcie się!
-mo goralka dwa warkocze, podzielicie się!
-hej gorale, nie bijcie się!
-mo goralka dwa warkocze, podzielicie się!
-
-Za lasami, za gorami, za dolinami
-pobili się dwaj gorale ciupagami
-
-Hej gorale, nie bijcie się!
-mo goralka dvoje oczu, podzielicie się!
-hej gorale, nie bijcie się!
-mo goralka dvoje oczu, podzielicie się!
-
-Za lasami, za gorami, za dolinami
-pobili się dwaj gorale ciupagami
-
-Hej gorale, nie bijcie się!
-mo goralka vjelkie serce, podzielicie się!
-hej gorale, nie bijcie się!
-mo goralka vjelkie serce, podzielicie się!
-
-Za lasami, za gorami, za dolinami
-pobili się dwaj gorale ciupagami
-
-Hej gorale, nie bijcie się!
-mo goralka dvoje ušy, podzielicie się!
-hej gorale, nie bijcie się!
-mo goralka dvoje ušy, podzielicie się!
-
-Za lasami, za gorami, za dolinami
-pobili się dwaj gorale ciupagami
-
-Hej gorale, nie bijcie się!
-mo goralka dvoje rynce, podzielicie się!
-hej gorale, nie bijcie się!
-mo goralka dvoje rynce, podzielicie się!
-
-Za lasami, za gorami, za dolinami
-pobili się dwaj gorale ciupagami
-
-Hej gorale, nie bijcie się!
-mo goralka dvoje nogi, podzielicie się!
-hej gorale, nie bijcie się!
-mo goralka dvoje nogi, podzielicie się!
-
-Za lasami, za gorami, za dolinami
-pobili się dwaj gorale ciupagami
-
-Hej gorale, nie bijcie się!
-mo goralka z przodu z tyłu, podzielicie się!
-hej gorale, nie bijcie się!
-mo goralka z przodu z tyłu, podzielicie się!
-
-
-
 ## Have You Ever Seen The Rain? ##
 && Creedence Clearwater Revival &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 ++
 
 [0: Am F(/C) C G C]
 
@@ -4305,51 +4158,6 @@ It' s allright
 
 [Z: A]
 It's allright
-
-
-
-## Heroes ##
-&& David Bowie &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[0: D G]
-
-[1: D G, C D Am Em D C G D]
-I I wish you could swim
-Like the dolphins like dolphins can swim
-Though nothing nothing will keep us together
-We can beat them forever and ever
-Oh we can be Heroes just for one day
-
-[I: D G]
-
-[2: D G, C D Am Em D C G D]
-I I will be King
-And you you will be Queen
-For nothing will drive them away
-We can be Heroes - just for one day
-We can be us - just for one day
-
-[3: D G]
-I I can remember (I remember)
-Standing by the wall (By the wall)
-And the guards shot above our heads (Over our heads)
-And we kissed as though nothing would fall (Nothing could fall)
-
-[B: C D Am Em D C G D]
-And the shame was on the other side
-Oh we can beat them forever and ever
-Then we can be Heroes just for one day
-
-[I: D G]
-
-[Z: D G, Am(7) Em D C G D G]
-We can be Heroes
-We can be Heroes
-We can be Heroes just for one day
-Maybe we’re lying then you better not stay
-But we could be safer just for one day
-We can be Heroes
 
 
 
@@ -5820,47 +5628,6 @@ without love oohhhhh where would you be
 
 
 
-## Lookin' Out My Back Door ##
-&& Creedence Clearwater Revival &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[1-2: H G#m E H F#]
-Just got home from Illinois, lock the front door, oh boy
-Got to sit down, take a rest on the porch
-Imagination sets in, pretty soon I'm singing
-Doo, doo, doo, lookin' out my back door
-
-There's a giant doing cartwheels, a statue wearing high heels
-Look at all the happy creatures dancing on the lawn
-Dinosaur victrola listening to Buck Owens
-Doo, doo, doo, lookin' out my back door
-
-[B: F# E H G#m F# H G#m E H F# H]
-Tambourines and elephants are playing in the band
-Won't you take a ride on the flyin' spoon Doo, doo doo
-Wondrous apparition provided by magician
-Doo, doo, doo, lookin' out my back door
-
-[S: H G#m E H F#]
-
-[B: F# E H G#m F# H G#m E H F# H]
-Tambourines and elephants are playing in the band
-Won't you take a ride on the flyin' spoon, doo, doo, doo
-Bother me tomorrow, today I'll find no sorrow
-Doo, Doo, Doo, lookin' out my back door
-
-[I: H A# A G# F# C# A#m G#]
-
-[3: C# A#m F# C# G#]
-Forward troubles Illinois, lock the front door, oh boy
-Look at all the happy creatures dancing on the lawn
-Bother me tomorrow, today I'll find no sorrow
-Doo, doo, doo, lookin' out my back door
-
-[Z: F# C# G# C#]
-
-
-
 ## Losing My Religion ##
 && R.E.M. &&
 ++ Výzva! z akordy.kytary.cz, zatím bez kontroly ++
@@ -6773,7 +6540,7 @@ na ty naše slepice
 
 ## On My Head ##
 && Dan Bárta &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 ++
 
 [0: D F#m G, A Hm]
 
@@ -6808,7 +6575,7 @@ looking for the right size and a good measure
 I'm a tough guy from the sky
 my good will drives me crazy
 
-[R: D F#m G, A]
+[R: D F#m G A]
 When I'm standing on my head
 you are crazy smiling
 Now we don't have it, we are mad
@@ -6824,7 +6591,7 @@ you are crazy smiling
 Now we don't have it, we are mad
 go round this speedy romancing
 
-[R: D F#m G, A D(maj7)]
+[R: D F#m G A D(maj7)]
 When I'm standing on my head
 you are crazy smiling
 Now we don't have it, we are mad
@@ -7733,81 +7500,6 @@ Rocket man, burnin' out his fuse up here alone
 [Z: D# A#]
 And I think it's gonna be a long long time
 And I think it's gonna be a long long time
-
-
-
-## Romeo And Juliet ##
-&& Dire Straits &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[0: G# D# C# D#]
-
-[1-2: G# Fm D# G# Fm C# D# C# D# G# C# D#]
-A lovestruck Romeo sings a streetsuss of serenade
-Laying everybody low with a love song that he made
-Finds a streetlight, steps out of the shade
-Says something like, "You and me, babe, how about it?"
-
-Juliet says, "Hey, it's Romeo, you nearly gave me a heart attack"
-He's underneath the window, she's singing, "Hey, la, my boyfriend's back
-You shouldn't come around here singing up at people like that
-Anyway, what you gonna do about it?"
-
-[R: G# D# Fm D# C#, D# G# C# Fm C# A#m G# C# D# Fm D# G#]
-"Juliet, the dice was loaded from the start
-And I bet, and you exploded into my heart
-And I forget, I forget the movie song
-When you gonna realize it was just that the time was wrong, Juliet?"
-
-[I: C# G# D# C# D#]
-
-[3: G# Fm D# G# Fm C# D# C# D# G# C# D#]
-Come up on different streets, they both were streets of shame
-Both dirty, both mean, yes, and the dream was just the same
-And I dreamed your dream for you and now your dream is real
-How can you look at me as if I was just another one of your deals?
-
-[4: G# D# Fm D# G# Fm C# D# C# D# G# C# D#]
-When you can fall for chains of silver you can fall for chains of gold
-You can fall for pretty strangers and the promises they hold
-You promised me everything, you promised me thick and thin, yeah
-Now you just say "oh, Romeo, yeah, you know I used to have a scene with him"
-
-[R: G# D# Fm C#, D# G# C# Fm C# A#m G# C# D# Fm D# G#]
-"Juliet, when we made love, you used to cry
-You said 'I love you like the stars above, I'll love you 'til I die'
-There's a place for us, you know the movie song
-When you gonna realize it was just that the time was wrong, Juliet?"
-
-[I: C# D# G#]
-
-[5-6: G# Fm D# G# Fm C# D# C# D# G# C# D#]
-I can't do the talk like they talk on the TV
-And I can't do a love song like the way it's meant to be
-I can't do everything but I'd do anything for you
-I can't do anything except be in love with you
-
-And all I do is miss you and the way we used to be
-All I do is keep the beat and bad company
-All I do is kiss you through the bars of a rhyme
-Julie, I'd do the stars with you any time
-
-[R: G# D# Fm C#, D# G# D# C# Fm C# A#m G# C# D# Fm D# G#]
-"Juliet, when we made love you used to cry
-You said 'I love you like the stars above, I'll love you 'til I die'
-And there's a place for us you know the movie song
-When you gonna realize it was just that the time was wrong, Juliet?"
-
-[6: C# D# G#]
-
-[7: G# Fm D# G# Fm C# D# C# D# G# C# D#(add9)]
-And a lovestruck Romeo, sings a streetsuss of serenade
-Laying everybody low with a love song that he made
-Finds a convenient streetlight, steps out of the shade
-Says something like, "You and me, babe, how about it?
-
-[Z: C# D#(add9)]
-You and me, babe, how about it?
 
 
 
@@ -9201,73 +8893,6 @@ Here I am stuck in the middle with you.
 
 
 
-## Sultans Of Swing ##
-&& Dire Straits &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[0: Dm C]
-
-[1: Dm C A# A, F C A# Dm A# C]
-You get a shiver in the dark, it's raining in the park but meantime
-South of the river you stop and you hold everything
-A band is blowing Dixie double four time
-You feel alright when you hear that music ring
-
-[2: Dm C A# A, F C A# Dm A# C A# C Dm]
-Well now, you step inside but you don't see too many faces
-Coming in out of the rain to hear the jazz go down
-Competition in other places
-Uh, but the horns, they blowin' that sound.
-Way on downsouth
-Way on downsouth
-London town
-
-[I: Dm C A# C]
-
-[3: Dm C A# A, F C A# Dm A# C]
-You check out Guitar George he knows all the chords
-Mind he's strictly rhythm he doesn't want to make it cry or sing
-They say an old guitar is all he can afford
-When he gets up under the lights to play his thing
-
-[4: Dm C A# A, F C A# Dm A# C A# C Dm]
-And Harry doesn't mind if he doesn't make the scene
-He's got a daytime job he's doing alright
-He can play the honky tonk like anything
-S aving it up for Friday night
-With the Sultans
-With the Sultans of Swing
-
-[I: Dm C A# C]
-
-[5: Dm C A# A, F C A# Dm A# C A# H Dm]
-Then a crowd of young boys they're fooling around in the corner
-Drunk and dressed in their best brown baggies and their platform soles
-They don't give a damm about any trumpet playing band
-It ain't what they call, Rock'n'Roll
-And the Sultans
-Yeah the Sultans played Creole
-
-[I: Dm C A# C]
-Creole
-
-[S: Dm C A# A, F C A# Dm A# C A# C]
-
-[I: Dm C A# C]
-
-[6: Dm C A# A(7), F C A# Dm A# H A# C Dm]
-And then the man he steps right up to the microphone
-And says at last just as the time bell rings
-"Goodnight, now it's time to go home"
-Then he makes it fast with one more thing:
-We are the Sultans
-We are the Sultans of Swing"
-
-[Z: Dm C A# C]
-/opakovat až do konce/
-
-
-
 ## Summer of '69 ##
 && Bryan Adams &&
 ++ zkontrolováno 16. 11. 2026 · Výzva! ++
@@ -9761,64 +9386,6 @@ Cause I know I don't belong,
 Here in heaven.
 
 [I: E(/G#) F#m(7) A(/E) D(/F#) E(7/7sus4) A]
-
-
-
-## The Blower's Daughter ##
-&& Damien Rice &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[1: E A(add9) H(add11) A(add9) E A(add9) H(add11) C#m]
-And so it is
-Just like you said it would be
-Life goes easy on me
-Most of the time
-And so it is
-The shorter story
-No love, no glory
-No hero in her sky
-
-[R: A G#m F#m E A(add9) H(add11) A(add9) H(add11) E]
-I can't take my eyes off of you
-I can't take my eyes off you
-I can't take my eyes off of you
-I can't take my eyes off you
-I can't take my eyes off you
-I can't take my eyes
-
-[2: E A(add9) H(add11) A(add9) E A(add9) H(add11) C#m]
-And so it is
-Just like you said it should be
-We'll both forget the breeze
-Most of the time
-And so it is
-The colder water
-The blower's daughter
-The pupil in denial
-
-[R: A(add9) G#m F#m E A(add9) H(add11) A(add9) H(add11)]
-I can't take my eyes off of you
-I can't take my eyes off you
-I can't take my eyes off of you
-I can't take my eyes off you
-I can't take my eyes off you
-I can't take my eyes
-
-[I: F# H(sus2) G#m C# D#m]
-Oooooooooohh
-Did I say that I loathe you?
-Did I say that I want to
-Leave it all behind?
-
-[R: H A#m G#m F# H C#]
-I can't take my mind off of you
-I can't take my mind off you
-I can't take my mind off of you
-I can't take my mind off you
-I can't take my mind off you
-I can't take my mind
-My mindmy mind
-'Til I find somebody new
 
 
 
@@ -11554,7 +11121,7 @@ ak túžiš po nevere, ďakujem, neprosí--ííí--m
 
 ## Žít jako kaskadér ##
 && Dalibor Janda &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 ++
 
 [1-2: E A F#m H]
 Auto na vodu,teplo ze zimy,city v pilulkách
