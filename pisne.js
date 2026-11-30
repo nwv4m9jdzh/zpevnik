@@ -2951,47 +2951,6 @@ And when I die alone, when I die alone, when I die I'll be on time
 
 
 
-## Close To Me ##
-&& The Cure &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[1-2: H G#m F#]
-I've waited hours for this
-I've made myself so sick
-I wish I'd stayed
-asleep today
-I never thought this day would end
-I never thought tonight could ever be
-this close to me
-
-Just try to see in the dark
-just try to make it work
-to feel the fear before you're here
-I make the shapes come much too close
-I pull my eyes out
-hold my breath and wait until I shake
-
-[B: E H]
-But if I had your faith
-then I could make it safe and clean
-If only I was sure
-that my head on the door was a dream
-
-[3: H G#m F#]
-I've waited hours for this
-I've made myself so sick
-I wish I'd stayed asleep today
-I never thought this day would end
-I never thought tonight could ever be
-this close to me
-
-[B: E H]
-But if I had your face
-then I could make it safe and clean
-if only I was sure that my head on the door was a dream
-
-
-
 ## Comfortably Numb ##
 && Pink Floyd &&
 ++ opraveno podle Ultimate Guitar 30. 11. 2026, zatím bez kontroly ++
@@ -5457,46 +5416,6 @@ Lola, lo lo lo lo Lola, lo lo lo lo Lola
 
 
 
-## Long Train Runnin' ##
-&& The Doobie Brothers &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[1: Gm(7)]
-Down around the corner half a mile from here
-see them long trains run and you watch them disappear
-
-[R: Cm(7) Gm(7) D#(/D) D(7) Gm(7)]
-without love where would you be now
-without love
-
-[2: Gm(7)]
-Though I saw miss lucy down along the track
-she lost her home and her family and she won t be coming back
-
-[R: Cm(7) Gm(7) D#(/D) D(7) Gm(7)]
-without love where would you be now
-without love
-
-[3: Gm(7)]
-with the Illinois Central and the Southern Central freight
-you got to keep on pushing Mama, you know they're running late
-
-[R: Cm(7) Gm(7) D#(/D) D(7) Gm(7)]
-without love where would you be now
-without love
-
-[4: Gm(7)]
-when the pistons keep on churning and the wheels go round and round
-and the steel rails are cold and hard for the miles that they go down
-
-[R: Cm(7) Gm(7) D#(/D) D(7)]
-without love where would you be now
-without love oohhhhh where would you be
-
-[Z: Gm(7)]
-
-
-
 ## Lucy In The Sky With Diamonds ##
 && The Beatles &&
 ++ z akordy.kytary.cz, zatím bez kontroly ++
@@ -5922,91 +5841,6 @@ Oooh babe,
 Oooh babe,
 Ooh babe, you'll always be baby to me.
 Mother, did it need to be so high?
-
-
-
-## Mr Brightside ##
-&& The Killers &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
-
-[0: C#(/C) F#]
-
-[1: C#(/C) F# G#]
-Coming out of my cage
-And I've been doing just fine
-Gotta gotta be down
-Because I want it all
-It started out with a kiss
-How did it end up like this?
-It was only a kiss
-It was only a kiss
-Now I'm falling asleep
-And she's calling a cab
-While he's having a smoke
-And she's taking the drag
-Now they're going to bed
-And my stomach is sick
-And it's all in my head
-But she's touching his
-
-[2: A#m G# F#]
-Chest now
-He takes off her dress now
-Let me go
-I just can't look
-It's killing me
-And taking control
-
-[R: C# F#(add9/maj7) A#m G#]
-Jealousy
-Turning saints into the sea
-Swimming through sick lullabies
-Choking on your alibis
-But it's just the price I pay
-Destiny is calling me
-Open up my eager eyes
-‘Cause I'm Mr. Brightside
-
-[3: C#(/C) F# G#]
-I'm coming out of my cage
-And I've been doing just fine
-Gotta gotta be down
-Because I want it all
-It started out with a kiss
-How did it end up like this?
-It was only a kiss
-It was only a kiss
-Now I'm falling asleep
-And she's calling a cab
-While he's having a smoke
-And she's taking the drag
-Now they're going to bed
-And my stomach is sick
-And it's all in my head
-But she's touching his
-
-[4: A#m G# F#]
-Chest now
-He takes off her dress now
-Let me go
-'Cause I just can't look
-It's killing me
-And taking control
-
-[R+Z: C# F#(add9/maj7) A#m G#]
-Jealousy
-Turning saints into the sea
-Swimming through sick lullabies
-Choking on your alibies
-But it's just the price I pay
-Destiny is calling me
-Open up my eager eyes
-‘Cause I'm Mr. Brightside
-
-I never
-I never
-I never
-I never
 
 
 
