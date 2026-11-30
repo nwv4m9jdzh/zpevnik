@@ -1075,7 +1075,7 @@ A z veliké dálky do uší mi zaznělo,
 
 ## Napojen ##
 && Tomáš Klus &&
-++ čeká na kontrolu ++
+++ zkontrolováno 30. 11. 2026 ++
 
 [Verse: E A E H E A E H F# A F# A H]
 Vzpomeň, jak's očima dítěte
