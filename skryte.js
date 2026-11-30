@@ -1245,4 +1245,190 @@ Oh oh oh, Oh oh oh, (You'll hear me roar) Oh oh oh
 You're gonna hear me roar
 
 
+## Everybody Hurts ##
+&& R.E.M. &&
+++ vyřazeno 30. 11. 2026 · z akordy.kytary.cz, zatím bez kontroly ++
+
+[0: G D]
+
+[1: D G(/F#)]
+When your day is long and the night
+The night is yours alone
+When you're sure you've had enough
+Of this life, hang on
+
+[R: Em A(sus2), D G D G D]
+Don't let yourself go
+'Cause everybody cries
+And everybody hurts sometimes
+Sometimes everything is wrong
+Now it's time to sing along
+
+[2: D G(/F#)]
+When your day is night alone
+If you feel like letting go
+If you think you've had too much
+Of this life, well, hang on
+
+[R: Em A(sus2)]
+'Cause everybody hurts
+Take comfort in your friends
+Everybody hurts
+
+[B: F# Hm(/F#), G(sus4) Am]
+Don't throw your hand
+Oh, no
+Don't throw your hand
+If you feel like you're alone
+No, no, no, you're not alone
+
+[3: D G(/F#)]
+If you're on your own in this life
+The days and nights are long
+When you think you've had too much
+Of this life to hang on
+
+[R: Em A(sus2), D G D G]
+Well, everybody hurts sometimes
+Everybody cries
+Everybody hurts sometimes
+And everybody hurts sometimes
+
+[Z: D G]
+So, hold on, hold on
+Hold on, hold on, hold on,
+Hold on, hold on, hold on
+Everybody hurts. No, no, no, no, no
+You are not alone
+
+
+## Losing My Religion ##
+&& R.E.M. &&
+++ vyřazeno 30. 11. 2026 · Výzva! z akordy.kytary.cz, zatím bez kontroly ++
+
+[0: F G Am C D(sus2) F G Am(7) G]
+
+[1-2: Am Em, Dm G]
+Oh, life is bigger
+It's bigger than you
+And you are not me
+The lengths that I will go to
+The distance in your eyes
+Oh no, I've said too much
+I set it up
+
+That's me in the corner
+That's me in the spotlight
+Losing my religion
+Trying to keep up with you
+And I don't know if I can do it
+Oh no, I've said too much
+I haven't said enough
+
+[R: G F G Am C D(sus2) F G Am(7)]
+I thought that I heard you laughing
+I thought that I heard you sing
+I think I thought I saw you try
+
+[3-4: Am Em, Dm G]
+Every whisper
+Of every waking hour
+I'm choosing my confessions
+Trying to keep an eye on you
+Like a hurt lost and blinded fool, fool
+Oh no, I've said too much
+I set it up
+
+Consider this
+Consider this, the hint of the century
+Consider this, the slip
+That brought me to my knees, failed
+What if all these fantasies come
+flailing around
+Now I've said too much
+
+[R: G F G Am C D(sus2) F G Am(7)]
+I thought that I heard you laughing
+I thought that I heard you sing
+I think I thought I saw you try
+
+[I: Am G F(maj7) G]
+
+[B: C D(sus2)]
+But that was just a dream
+That was just a dream
+
+[5: Am Em, Dm G]
+That's me in the corner
+That's me in the spotlight
+Losing my religion
+Trying to keep up with you
+And I don't know if I can do it
+Oh no, I've said too much
+I haven't said enough
+
+[R: G F G Am(/H) C D(sus2) F G Am(/H) C]
+I thought that I heard you laughing
+I thought that I heard you sing
+I think I thought I saw you try
+
+[Z: D(sus2) F G Am(/H) C D(sus2) F G Am(7) G]
+But that was just a dream
+Try, cry, why try?
+That was just a dream,
+Just a dream, just
+a dream, dream
+
+
+## We Are The Champions ##
+&& Queen &&
+++ vyřazeno 30. 11. 2026 · z akordy.kytary.cz, zatím bez kontroly ++
+
+[1: Cm Gm, A# D# G# D# G# D# A# Cm F A# Gm A#(7) C]
+I've paid my dues.
+time after time
+I've done my sentence
+But committed no crime
+And bad mistakes
+I've made a few
+I've had my share of sand
+Kicked in my face
+But I've come through
+
+[R: F Am Dm A# C F Am A# D Gm C A#m Am G F Cm(7) G# A# Cm Gm]
+We are the champions, my friends
+And we'll keep on fighting till the end
+We are the champions
+We are the champions
+No time for the losers
+'Cause we are the champions of the world
+
+[2: Cm Gm, D# G# D# G# D# A# Cm F A# Gm A#(7) C]
+I've taken my bows
+And my curtain calls
+You've brought me fame and fortune and everything that goes with it
+I thank you all
+But it's been no bed of roses
+no pleasure cruise
+I consider it a challenge before the
+whole human race
+And I ain't gonna lose
+And we mean to go on, and on, and on, and on
+
+[R: F Am Dm A# C F Am A# D Gm C A#m Am G F Cm(7) G# A# Cm Gm]
+We are the champions, my friends
+And we'll keep on fighting till the end
+We are the champions
+We are the champions
+No time for the losers
+'Cause we are the champions of the world
+
+We are the champions, my friends
+And we'll keep on fighting till the end
+We are the champions
+We are the champions
+No time for the losers
+'Cause we are the champions
+
+
 `;
