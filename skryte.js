@@ -1099,4 +1099,150 @@ Every day discovering something brand new
 I'm in love with the shape of you
 
 
+## Die With A Smile ##
+&& Lady Gaga &&
+++ vyřazeno 30. 11. 2026 · Výzva! z akordy.kytary.cz, zatím bez kontroly ++
+
+[1: A(6) D(maj7)]
+I, I just woke up from a dream
+Where you and I had to say goodbye
+And I don't know what it all means
+But since I survived, I realised
+
+[2: A(6) C#m(7) F#(sus4)]
+Wherever you go, that's where I'll follow
+Nobody's promised tomorrow
+So I'ma love you every night like it's the last night
+Like it's the last night
+
+[R: Hm(7/7/E) C#m(7) F#m, A(6) D(maj7)]
+If the world was ending,
+I'd wanna be next to you
+If the party was over
+and our time on Earth was through
+I'd wanna hold you
+just for a while and die with a smile
+If the world was ending,
+I'd wanna be next to you
+
+[3: A(6) D(maj7)]
+Ooh, lost, lost in the words that we scream
+I don't even wanna do this anymore
+'Cause you already know what you mean to me
+And our love's the only war worth fighting for
+
+[4: A(6) C#m(7) F#(sus4)]
+Wherever you go, that's where I'll follow
+Nobody's promised tomorrow
+So I'ma love you every night like it's the last night
+Like it's the last night
+
+[R: Hm(7/7/E) C#m(7) F#m, A(6) D(maj7)]
+If the world was ending,
+I'd wanna be next to you
+If the party was over
+and our time on Earth was through
+I'd wanna hold you
+just for a while and die with a smile
+If the world was ending,
+I'd wanna be next to you
+
+[R: A(6) D(maj7)]
+Right next to you
+Next to you
+Right next to you
+Oh-oh, oh
+
+[I: F#m]
+
+[R: Hm(7/7/E) C#m(7) F#m, A E(/G#) F#m C#m(7) Hm(7/7/E) A Hm]
+If the world was ending,
+I'd wanna be next to you
+If the party was over
+and our time on Earth was through
+I'd wanna hold you
+just for a while
+and die with a smile
+If the world was ending,
+I'd wanna be next to you
+
+[R: Hm(7/7/E) A(6)]
+If the world was ending,
+I'd wanna be next to you
+
+[R: D(maj7) A(6)]
+Ooh
+I'd wanna be next to you
+
+
+## Roar ##
+&& Katy Perry &&
+++ vyřazeno 30. 11. 2026 · z akordy.kytary.cz, zatím bez kontroly ++
+
+[0: A#(sus2)]
+
+[1-2: A# Cm Gm D#]
+I used to bite my tongue and hold my breath
+Scared to rock the boat and make a mess
+So I sit quietly, agree politely
+I guess that I forgot I had a choice
+I let you push me past the breaking point
+I stood for nothing, so I fell for everything
+
+You held me down, but I got up
+Already brushing off the dust
+You hear my voice, you hear that sound
+Like thunder, gonna shake the ground
+You held me down, but I got up
+Get ready cause I've had enough
+I see it all, I see it now
+
+[R: D# A#(sus2) Cm Gm]
+I got the eye of the tiger, the fighter,
+Dancing through the fire
+Cause I am a champion and you're gonna hear me roar
+Louder, louder than a lion
+Cause I am a champion and you're gonna hear me roar
+Oh oh oh, Oh oh oh, Oh oh oh
+You're gonna hear me roar
+
+[3-4: A# Cm Gm D#]
+Now I'm floatin' like a butterfly
+Stingin' like a bee I earned my stripes
+I went from zero, to my own hero
+
+You held me down, but I got up
+Already brushing off the dust
+You hear my voice, you hear that sound
+Like thunder, gonna shake the ground
+You held me down, but I got up
+Get ready cause I've had enough
+I see it all, I see it now
+
+[R: D# A# Cm Gm, F]
+I got the eye of the tiger, the fighter,
+Dancing through the fire
+Cause I am a champion and you're gonna hear me roar
+Louder, louder than a lion
+Cause I am a champion and you're gonna hear me roar
+Oh oh oh, Oh oh oh, Oh oh oh
+You're gonna hear me roar
+Oh oh oh, (Hey) Oh oh oh, (You'll hear me roar) Oh oh oh
+You're gonna hear me roar
+
+[I: F]
+Roar, roar, roar, roar
+
+[R: A# Cm Gm D#]
+I got the eye of the tiger, the fighter,
+Dancing through the fire
+Cause I am a champion and you're gonna hear me roar
+Louder, louder than a lion
+Cause I am a champion and you're gonna hear me roar
+Oh oh oh, Oh oh oh, (Yeah) Oh oh oh
+You're gonna hear me roar
+Oh oh oh, Oh oh oh, (You'll hear me roar) Oh oh oh
+You're gonna hear me roar
+
+
 `;
