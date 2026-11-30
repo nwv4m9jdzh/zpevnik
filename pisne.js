@@ -2322,11 +2322,11 @@ Any way the wind blows
 
 ## Brain Damage ##
 && Pink Floyd &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ opraveno podle Ultimate Guitar 30. 11. 2026, zatím bez kontroly ++
 
 [0: D]
 
-[1-2: D G(7/D), E(/D) A(7) D(7/sus2/7sus2)]
+[1-2: D G(7/D), D E(/D) A(7) D(7/sus2/7sus2)]
 The lunatic is on the grass
 The lunatic is on the grass
 Remembering games and daisy chains and laughs
@@ -2337,13 +2337,13 @@ The lunatics are in my hall
 The paper holds their folded faces to the floor
 And every day the paper boy brings more
 
-[R: G A C, Hm(7) Em A(sus4)]
+[R: G A C G, Hm(7) Em A(sus4) A]
 And if the dam breaks open many years too soon
 And if there is no room upon the hill
 And if your head explodes with dark forebodings too
 I'll see you on the dark side of the moon
 
-[3: D G(7/D), E(/D) A(7) D(sus2) E(/D) A(7) D(7/sus2/7sus2)]
+[3: D G(7/D), D E(/D) A(7) D(sus2), D E(/D) A(7) D(7/sus2/7sus2)]
 The lunatic is in my head (laughter)
 The lunatic is in my head
 You raise the blade, you make the change
@@ -2351,13 +2351,13 @@ You rearrange me till I'm sane
 You lock the door, and throw away the key
 There's someone in my head but it's not me
 
-[R: G A C, Hm(7) Em A(sus4)]
+[R: G A C G, Hm(7) Em A(sus4) A]
 And if the cloud bursts, thunder in your ear
 You shout and no one seems to hear
 And if the band you're in starts playing different tunes
 I'll see you on the dark side of the moon
 
-[Z: D G(7/D), E(/D) A(7) D(sus2) E(/D) A(7) D(sus2)]
+[Z: D G(7/D) D G(7/D), D E(/D) A(7) D(sus2), D E(/D) A(7) D(sus2)]
 
 
 
@@ -2994,9 +2994,9 @@ if only I was sure that my head on the door was a dream
 
 ## Comfortably Numb ##
 && Pink Floyd &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ opraveno podle Ultimate Guitar 30. 11. 2026, zatím bez kontroly ++
 
-[1-3: Hm A G D(/F#) Em]
+[1-3: H(sus2) Hm A G G(/F#) Em Hm]
 Hello?
 Is there anybody in there?
 Just nod if you can hear me.
@@ -3012,7 +3012,7 @@ I'll need some information first.
 Just the basic facts.
 Can you show me where it hurts?
 
-[R: D A D A G(/H) C G C G, A G(/H) C G D]
+[R: D A D A, G(/H) C G G(/H) C G, D A D A, G(/H) C G G(/H) C G, A G(/H) C(add9) G D]
 There is no pain you are receding
 A distant ship smoke on the horizon.
 You are only coming through in waves.
@@ -3024,10 +3024,12 @@ I can't explain you would not understand
 This is not how I am.
 I have become comfortably numb.
 
+[S: D A D A C G C G]
+
 [4: A G(/H) C G D]
 I have become comfortably numb.
 
-[5-6: Hm A G D(/F#) Em]
+[5-6: H(sus2) Hm A G Em Hm]
 O.K.
 Just a little pinprick.
 There'll be no more, ah!
@@ -3038,7 +3040,7 @@ I do believe it's working, good.
 That'll keep you going through the show
 Come on it's time to go.
 
-[R: D A D A G(/H) C G C G, A G(/H) C G D]
+[R: D A D A, G(/H) C G G(/H) C G, D A D A, G(/H) C G G(/H) C G, A G(/H) C(add9) G D]
 There is no pain you are receding
 A distant ship, smoke on the horizon.
 You are only coming through in waves.
@@ -3051,6 +3053,8 @@ I cannot put my finger on it now
 The child is grown,
 The dream is gone.
 I have become comfortably numb.
+
+[S: Hm A G Em Hm]
 
 
 
