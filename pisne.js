@@ -8094,7 +8094,7 @@ a ty, jak stará Sibyla, jsi z pohledů věštila
 
 ## Snad jsem to zavinil já ##
 && Olympic &&
-++ Klavír? z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 · Klavír? ++
 
 [1: Am C D Dm(7) E Am C D Dm C H A# Am C H A# Am Dm(7) G C E]
 Zas jsi tak smutná
