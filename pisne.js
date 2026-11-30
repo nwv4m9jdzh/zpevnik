@@ -10763,7 +10763,7 @@ zatanči, a pak ke mně pojď
 
 ## Žily ##
 && No Name &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 ++
 
 [0: C#m]
 
