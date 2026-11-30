@@ -5352,11 +5352,11 @@ Darling, won't you ease my worried mind
 
 ## Learning To Fly ##
 && Pink Floyd &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 ++
 
 [0: G Em]
 
-[1: G D]
+[1: G Em]
 Into the distance, a ribbon of black;
 Stretched to the point of no turning back
 A flight of fancy on a windswept field;
@@ -5364,27 +5364,27 @@ Standing alone my senses reel
 A fatal attraction is holding me fast;
 How can I escape this irresistible grasp?
 
-[2: C Am F C D G]
+[2: C Am F, C D G]
 Can't keep my eyes from the circling skies;
 Tongue-tied and twisted,
 Just an earth-bound misfit, I
 
 [2: G Em]
 
-[3: G D G Em(7) D]
+[3: G Em]
 Ice is forming on the tips of my wings;
 Unheeded warnings, I thought I thought of everything
 No navigator to find my way home;
 Unladen, empty and turned to stone
 
-[4: C Am F, D G]
+[4: C Am F, C D G]
 A soul in tension that's learning to fly;
 Condition grounded but determined to try
 Can't keep my eyes from the circling skies;
 Tongue-tied and twisted,
 Just an earth-bound misfit, I
 
-[5: G D G Em(7)]
+[5: G Em]
 Above the planet on a wing and a prayer;
 My grubby halo, a vapor trail in the empty air
 Across the clouds I see my shadow fly;
@@ -5392,7 +5392,7 @@ Out of the corner of my watering eye
 A dream unthreatened by the morning light;
 Could blow this soul right through the roof of the night
 
-[6: C Am F, D G]
+[6: C Am F, C D G]
 There's no sensation to compare with this;
 Suspended animation, a state of bliss
 Can't keep my mind from the circling sky;
@@ -6015,9 +6015,9 @@ But she couldn't find how to push through
 
 ## Mother ##
 && Pink Floyd &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 ++
 
-[1: G C(/G) G C(/G) G C(/G) G D C(/G)]
+[1: G C, C G, D C, G]
 Mother, do you think they'll drop the bomb?
 Mother, do you think they'll like this song?
 Mother, do you think they'll try to break my balls?
@@ -6027,7 +6027,7 @@ Mother, should I trust the government?
 Mother, will they put me in the firing line?
 Ooh ah, is it just a waste of time?
 
-[R: G C(/G) F C(/G) F C(/G) F C(/G) F C(/G) F C(/G) G D C(/G) D C(/G) D C(/G)]
+[R: G C, F C (G), D C, G]
 Hush now baby, baby, don't you cry.
 Mamma's gonna make all of your nightmares come true,
 Mamma's gonna put all of her fears into you,
@@ -6038,13 +6038,13 @@ Oooh babe,
 Oooh babe,
 Ooh babe, of course Mamma's gonna help build the wall.
 
-[2: G C(/G), D C(/G) G]
+[2: G C, C G, D C, G]
 Mother, do you think she's good enough, for me?
 Mother, do you think she's dangerous, to me?
 Mother, will she tear your little boy apart?
 Ooh ah, Mother, will she break my heart?
 
-[R: G C(/G) F C(/G) F C(/G) F C(/G) F C(/G) F C(/G) G D C(/G) D C(/G) D C(/G)]
+[R: G C, F C (G), D C, G]
 Hush now baby, baby, don't you cry.
 Mamma's going to check out all your girlfriends for you,
 Mamma won't let anyone dirty get through,
