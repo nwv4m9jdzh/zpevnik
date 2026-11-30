@@ -7731,7 +7731,7 @@ Ooh-ooh, hoo, shut up and dance with me
 
 ## Sibyla ##
 && Tomáš Klus &&
-++ z akordy.kytary.cz, zatím bez kontroly ++
+++ zkontrolováno 30. 11. 2026 · asi sedí ++
 
 [0: Cm]
 
